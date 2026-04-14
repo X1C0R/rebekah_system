@@ -1,0 +1,47 @@
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\try system.exe.config
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\try system.exe
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\try system.pdb
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.csproj.AssemblyReference.cache
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try_system.Form1.resources
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try_system.Properties.Resources.resources
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.csproj.GenerateResource.cache
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.csproj.CoreCompileInputs.cache
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.exe
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.pdb
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Microsoft.Bcl.HashCode.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Npgsql.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Buffers.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Collections.Immutable.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Memory.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Numerics.Vectors.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Text.Encodings.Web.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Text.Json.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Threading.Channels.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.ValueTuple.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Microsoft.Bcl.HashCode.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Npgsql.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Buffers.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Collections.Immutable.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Memory.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Numerics.Vectors.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Text.Encodings.Web.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Text.Json.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Threading.Channels.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.ValueTuple.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\obj\Debug\try system.csproj.Up2Date
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Newtonsoft.Json.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Supabase.Core.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Supabase.Postgrest.dll
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Newtonsoft.Json.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Supabase.Core.xml
+E:\Users\GOD IS LOVE\Documents\Mark code\try system\try system\bin\Debug\Supabase.Postgrest.xml

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://civttr83u8gur"]
+
+[node name="Label" type="Label"]
+visible = false
+offset_left = 538.0
+offset_top = 338.0
+offset_right = 629.0
+offset_bottom = 361.0
+text = "hello, world"

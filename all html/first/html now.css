@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    margin: 0%;
+}
+
+#container{
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: auto;
+    margin-left: auto;
+    display:flex;
+    background-color: pink;
+    width: 30%;
+    height: 350px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+#login{
+    border: 1px solid black;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#name{
+ font-family: 'Courier New', Courier, monospace;
+ margin-top: -50px;
+ margin-left: -50px;
+ font-size: 50px;
+}
+
+
+#inputs{  
+    display: flex;
+    flex-direction: column;
+}
+
+.input{
+    margin-bottom: 10px;
+    height:20px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+}

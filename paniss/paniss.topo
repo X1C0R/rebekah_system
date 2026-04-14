@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.200T">
+    <devices>
+        <dev id="5CFF5585-69EB-4e88-8166-E74837584ABF" name="LSW1" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-51-5A-2A" com_port="2001" bootmode="0" cx="188.000000" cy="178.000000" edit_left="217" edit_top="265">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="F548D52C-25F6-41d4-8421-267DD0B2799A" name="LSW2" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-FC-29-CE" com_port="2002" bootmode="0" cx="410.000000" cy="166.000000" edit_left="455" edit_top="251">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="626FD217-6CC9-4a8a-95B1-0698376A3210" name="AR2" poe="0" model="AR1220" settings="" system_mac="00-E0-FC-33-5D-08" com_port="2000" bootmode="0" cx="311.000000" cy="73.000000" edit_left="338" edit_top="127">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+                <interface sztype="Ethernet" interfacename="Ethernet" count="8" />
+            </slot>
+        </dev>
+        <dev id="F7A8EF21-2659-4340-95AA-BC53F76549FB" name="PC1" poe="0" model="PC" settings=" -simpc_ip 200.1.2.5  -simpc_mask 255.255.255.0  -simpc_gateway 200.1.2.3  -simpc_mac 54-89-98-39-77-08  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-39-77-08" com_port="0" bootmode="0" cx="112.000000" cy="354.000000" edit_left="139" edit_top="408">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="BC3B31A4-A320-4d2f-A32F-ABC6A6F6500A" name="PC2" poe="0" model="PC" settings=" -simpc_ip 200.1.2.7  -simpc_mask 255.255.255.0  -simpc_gateway 200.1.2.3  -simpc_mac 54-89-98-B8-67-97  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-B8-67-97" com_port="0" bootmode="0" cx="271.000000" cy="356.000000" edit_left="298" edit_top="410">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="24E7A309-E04F-4a5d-BF90-D3611C1420E2" name="PC3" poe="0" model="PC" settings=" -simpc_ip 200.1.3.5  -simpc_mask 255.255.255.0  -simpc_gateway 200.1.3.3  -simpc_mac 54-89-98-C9-0D-9A  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-C9-0D-9A" com_port="0" bootmode="0" cx="386.000000" cy="378.000000" edit_left="413" edit_top="432">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="FFFFA5CD-3600-4c4d-967B-1837FDA1A44F" name="PC4" poe="0" model="PC" settings=" -simpc_ip 200.1.3.7  -simpc_mask 255.255.255.0  -simpc_gateway 200.1.3.3  -simpc_mac 54-89-98-AE-47-69  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-AE-47-69" com_port="0" bootmode="0" cx="523.000000" cy="294.000000" edit_left="550" edit_top="348">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="626FD217-6CC9-4a8a-95B1-0698376A3210" destDeviceID="5CFF5585-69EB-4e88-8166-E74837584ABF">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="305.155975" srcBoundRect_Y="128.037598" srcOffset_X="-59.000000" srcOffset_Y="-10.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="247.844040" tarBoundRect_Y="176.962402" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="626FD217-6CC9-4a8a-95B1-0698376A3210" destDeviceID="F548D52C-25F6-41d4-8421-267DD0B2799A">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="369.474396" srcBoundRect_Y="129.566864" srcOffset_X="18.000000" srcOffset_Y="-17.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="405.525604" tarBoundRect_Y="163.433136" tarOffset_X="-50.000000" tarOffset_Y="12.000000" />
+        </line>
+        <line srcDeviceID="5CFF5585-69EB-4e88-8166-E74837584ABF" destDeviceID="F7A8EF21-2659-4340-95AA-BC53F76549FB">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="197.880402" srcBoundRect_Y="244.645386" srcOffset_X="-69.000000" srcOffset_Y="2.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="156.119598" tarBoundRect_Y="341.354614" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="5CFF5585-69EB-4e88-8166-E74837584ABF" destDeviceID="BC3B31A4-A320-4d2f-A32F-ABC6A6F6500A">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="233.249756" srcBoundRect_Y="244.138016" srcOffset_X="14.000000" srcOffset_Y="-2.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="279.750244" tarBoundRect_Y="343.861969" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="F548D52C-25F6-41d4-8421-267DD0B2799A" destDeviceID="24E7A309-E04F-4a5d-BF90-D3611C1420E2">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="432.142303" srcBoundRect_Y="235.909683" srcOffset_X="-59.000000" srcOffset_Y="16.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="417.857697" tarBoundRect_Y="362.090332" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="F548D52C-25F6-41d4-8421-267DD0B2799A" destDeviceID="FFFFA5CD-3600-4c4d-967B-1837FDA1A44F">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="465.579681" srcBoundRect_Y="225.373444" srcOffset_X="51.000000" srcOffset_Y="-11.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="521.420349" tarBoundRect_Y="288.626556" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips />
+</topo>
